@@ -1,0 +1,1 @@
+# physik7.magnetismus
